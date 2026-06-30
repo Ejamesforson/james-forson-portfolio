@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Claude Code dev files (not for public repos)
+.claude/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
