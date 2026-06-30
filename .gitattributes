@@ -1,0 +1,14 @@
+# Normalize line endings to LF on commit (Vercel runs Linux)
+* text=auto eol=lf
+
+# Binary files — never touch line endings
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
